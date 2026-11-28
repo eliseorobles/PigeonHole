@@ -99,3 +99,7 @@ Issues and pull requests are welcome. By contributing, you agree that your contr
 ## SEO Keywords
 
 iOS game solver, SwiftUI game assistant, Stockfish iOS integration, chess engine Swift, word hunt solver Swift, anagram solver iOS, connect four minimax Swift, mancala AI, battleship probability calculator, open source game AI.
+
+---
+
+Built by [Eliseo Robles](https://eliseorobles.com), CTO of [NurivaTech](https://nurivatech.ai). More open-source projects at [eliseorobles.github.io](https://eliseorobles.github.io).
